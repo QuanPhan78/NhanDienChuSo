@@ -1,3 +1,3 @@
-# doanver2
+# Nhận dạng số viết tay
 
-A new Flutter project.
+Đồ án môn học Deep Learning
